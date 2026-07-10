@@ -34,12 +34,6 @@
                             <shadedArtifactAttached>true</shadedArtifactAttached>
                             <shadedClassifierName>shaded</shadedClassifierName>
                             <createDependencyReducedPom>false</createDependencyReducedPom>
-                            <transformers>
-                                <!-- Specific transformer to set the ShadowMain-Class in MANIFEST.MF -->
-                                <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
-                                    <mainClass>org.example.ProdMain</mainClass>
-                                </transformer>
-                            </transformers>
                             <!-- Optional: Filters to exclude signature files from dependencies
                                  (often required when shading dependencies that are signed) -->
                             <filters>
